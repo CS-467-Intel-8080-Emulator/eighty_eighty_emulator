@@ -11,7 +11,7 @@ Either way, you must supply your own Space Invaders ROM files. See [Add Game Fil
 **System Requirements**: We tested the emulator on the following operating systems. It may also run on other versions or distributions, but we can't guarantee it.
 * Windows: Windows 10 or later
 * macOS: macOS 26 or later
-* Linux: Ubuntu 26.04 or later
+* Linux: Ubuntu 22.04 or later
 
 # Option 1: Download a Release
 1. On the [Releases](https://github.com/CS-467-Intel-8080-Emulator/eighty_eighty_emulator/releases) page, under **Assets** for the newest release, download the zip file for your platform:
