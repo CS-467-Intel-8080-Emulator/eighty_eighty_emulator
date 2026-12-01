@@ -2,7 +2,11 @@
 
 [![CI](https://github.com/CS-467-Intel-8080-Emulator/eighty_eighty_emulator/actions/workflows/ci.yml/badge.svg)](https://github.com/CS-467-Intel-8080-Emulator/eighty_eighty_emulator/actions/workflows/ci.yml)
 
-An Intel 8080 arcade emulator. It currently supports Space Invaders. There are two ways to get it:
+An Intel 8080 arcade emulator. It currently supports Space Invaders.
+
+![Space Invaders running in the emulator](docs/images/invaders.png)
+
+There are two ways to get it:
 * [Option 1: Download a release](#option-1-download-a-release). Download, add the ROM files, and run. No build tools needed.
 * [Option 2: Build from source](#option-2-build-from-source). Compile, test, and run the emulator yourself.
 
