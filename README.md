@@ -2,7 +2,11 @@
 
 [![CI](https://github.com/CS-467-Intel-8080-Emulator/eighty_eighty_emulator/actions/workflows/ci.yml/badge.svg)](https://github.com/CS-467-Intel-8080-Emulator/eighty_eighty_emulator/actions/workflows/ci.yml)
 
-An Intel 8080 arcade emulator. It currently supports Space Invaders. There are two ways to get it:
+An Intel 8080 arcade emulator. It currently supports Space Invaders.
+
+![Space Invaders running in the emulator](docs/images/invaders.png)
+
+There are two ways to get it:
 * [Option 1: Download a release](#option-1-download-a-release). Download, add the ROM files, and run. No build tools needed.
 * [Option 2: Build from source](#option-2-build-from-source). Compile, test, and run the emulator yourself.
 
@@ -11,7 +15,7 @@ Either way, you must supply your own Space Invaders ROM files. See [Add Game Fil
 **System Requirements**: We tested the emulator on the following operating systems. It may also run on other versions or distributions, but we can't guarantee it.
 * Windows: Windows 10 or later
 * macOS: macOS 26 or later
-* Linux: Ubuntu 26.04 or later
+* Linux: Ubuntu 22.04 or later
 
 # Option 1: Download a Release
 1. On the [Releases](https://github.com/CS-467-Intel-8080-Emulator/eighty_eighty_emulator/releases) page, under **Assets** for the newest release, download the zip file for your platform:
@@ -49,6 +53,7 @@ Either way, you must supply your own Space Invaders ROM files. See [Add Game Fil
 
 **Troubleshooting**:
 * Windows: If a "Windows protected your PC" dialog opens when you run the executable, click **More info** and then **Run anyway**.
+* Linux: If the game has no sound, your system may be missing audio libraries. This is common on minimal installs such as WSL. On Ubuntu 22.04, run `sudo apt install libpulse0 libasound2`. On Ubuntu 24.04 or later, run `sudo apt install libpulse0 libasound2t64`.
 * If the window closes right away, run the program from a terminal in the unzipped folder to see the error message (`.\8080.exe` on Windows, `./8080` on Linux/macOS). Usually, the `assets` folder isn't next to the executable, or the ROM files are missing or misnamed.
 
 For more ways to run the program, see [Run](#run).
