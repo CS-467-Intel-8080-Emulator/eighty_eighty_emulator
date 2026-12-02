@@ -44,6 +44,7 @@ Either way, you must supply your own Space Invaders ROM files. See [Add Game Fil
 
    **macOS**:
    ```sh
+   chmod +w assets
    chmod +x 8080
    xattr -d com.apple.quarantine 8080
    ./8080
@@ -54,6 +55,7 @@ Either way, you must supply your own Space Invaders ROM files. See [Add Game Fil
 **Troubleshooting**:
 * Windows: If a "Windows protected your PC" dialog opens when you run the executable, click **More info** and then **Run anyway**.
 * Linux: If the game has no sound, your system may be missing audio libraries. This is common on minimal installs such as WSL. On Ubuntu 22.04, run `sudo apt install libpulse0 libasound2`. On Ubuntu 24.04 or later, run `sudo apt install libpulse0 libasound2t64`.
+* macOS: If saving with F5 fails with "No such file or directory", the `assets` folder is read-only. Run `chmod +w assets`.
 * If the window closes right away, run the program from a terminal in the unzipped folder to see the error message (`.\8080.exe` on Windows, `./8080` on Linux/macOS). Usually, the `assets` folder isn't next to the executable, or the ROM files are missing or misnamed.
 
 For more ways to run the program, see [Run](#run).
